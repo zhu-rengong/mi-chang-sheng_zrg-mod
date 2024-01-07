@@ -27,10 +27,10 @@ public class Plugin : BaseUnityPlugin
     [HarmonyPostfix, HarmonyPatch(typeof(MainUICreateAvatar), "CreateFinsh")]
     public static void MainUICreateAvatar_CreateFinsh_Postfix()
     {
-        // 玩家拥有天赋【殇道初明】：悟道点+20
+        // 玩家拥有天赋【殇道初明】：悟道点+8
         if (PlayerEx.HasTianFu(690001))
         {
-            PlayerEx.Player.WuDaoDian += 20;
+            PlayerEx.Player.WuDaoDian += 8;
         }
 
         // 玩家拥有天赋【固灵根】：五系权重+50
@@ -43,12 +43,12 @@ public class Plugin : BaseUnityPlugin
         }
 
         // 玩家拥有天赋【炼丹狂魔】：
-        // 初始丹道感悟境界达到融会贯通(+100000)
-        // 初始解锁1~4级的所有丹道技能
+        // 初始丹道感悟境界达到初窥门径(+5000)
+        // 初始丹道领悟识药、剔毒、控火、抗毒
         if (PlayerEx.HasTianFu(690021))
         {
-            PlayerEx.Player.wuDaoMag.addWuDaoEx(21, 100000);
-            foreach (var id in new int[] { 2101, 2111, 2112, 2121, 2122, 2123, 2131 })
+            PlayerEx.Player.wuDaoMag.addWuDaoEx(21, 5000);
+            foreach (var id in new int[] { 2101, 2111, 2121, 2122 })
             {
                 PlayerEx.Player.wuDaoMag.addWuDaoSkill(21, id);
                 PlayerEx.Player.WuDaoDian += jsonData.instance.WuDaoJson[id.ToString()]["Cast"].I;
@@ -56,12 +56,12 @@ public class Plugin : BaseUnityPlugin
         }
 
         // 玩家拥有天赋【炼器狂魔】：
-        // 初始器道感悟境界达到融会贯通(+100000)
-        // 初始解锁1~4级的所有器道技能
+        // 初始器道感悟境界达到初窥门径(+5000)
+        // 初始器道领悟朱雀、白虎、青龙、增速
         if (PlayerEx.HasTianFu(690031))
         {
-            PlayerEx.Player.wuDaoMag.addWuDaoEx(22, 100000);
-            foreach (var id in new int[] { 2201, 2202, 2211, 2212, 2213, 2221, 2231 })
+            PlayerEx.Player.wuDaoMag.addWuDaoEx(22, 5000);
+            foreach (var id in new int[] { 2201, 2202, 2211, 2221 })
             {
                 PlayerEx.Player.wuDaoMag.addWuDaoSkill(22, id);
                 PlayerEx.Player.WuDaoDian += jsonData.instance.WuDaoJson[id.ToString()]["Cast"].I;
@@ -69,16 +69,26 @@ public class Plugin : BaseUnityPlugin
         }
 
         // 玩家拥有天赋【布阵狂魔】：
-        // 初始阵道感悟境界达到融会贯通(+100000)
-        // 初始解锁1~4级的所有阵道技能
+        // 初始阵道感悟境界达到初窥门径(+5000)
+        // 初始阵道领悟奇门、八卦、聚灵、两仪
+        // 初始学会《聚灵阵》
         if (PlayerEx.HasTianFu(690041))
         {
-            PlayerEx.Player.wuDaoMag.addWuDaoEx(10, 100000);
-            foreach (var id in new int[] { 1001, 1011, 1021, 1022, 1031, 1032 })
+            PlayerEx.Player.wuDaoMag.addWuDaoEx(10, 5000);
+            foreach (var id in new int[] { 1001, 1011, 1022, 1031 })
             {
                 PlayerEx.Player.wuDaoMag.addWuDaoSkill(10, id);
                 PlayerEx.Player.WuDaoDian += jsonData.instance.WuDaoJson[id.ToString()]["Cast"].I;
             }
+            new GUIPackage.item(3801).realizeSeid1(1);
+        }
+
+        // 玩家拥有天赋【天生敏足】：
+        // 初始学会《轻身术》和《罗烟步》
+        if (PlayerEx.HasTianFu(690071))
+        {
+            new GUIPackage.item(4601).realizeSeid2(2);
+            new GUIPackage.item(3540).realizeSeid1(1);
         }
     }
 
@@ -131,7 +141,7 @@ public class Plugin : BaseUnityPlugin
         var newLabel = ilGenerator.DefineLabel();
         ops[idx3].operand = newLabel;
 
-        // 如果玩家拥有天赋【净丹神壳】：服用废丹后免疫丹毒
+        // 玩家拥有天赋【净丹仙贝】：服用废丹后免疫丹毒
         ops.InsertRange(idx2, new List<CodeInstruction>(){
             new (OpCodes.Ldarg_0) { labels = new List<Label>() { newLabel } },
             new (OpCodes.Call, AccessTools.Method(typeof(Plugin), nameof(Plugin.CheckTianFu690051), new Type[] { typeof(GUIPackage.item) })),
