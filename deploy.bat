@@ -1,5 +1,5 @@
 @echo off
-set /p copyDll=Do you want to continue? (Y/N)
+set /p copyDll=Do you want to copy dll? (Y/N)
 if -%copyDll%-==-Y- call:copyDll
 if -%copyDll%-==-N- call:copyFiles
 goto :eof
