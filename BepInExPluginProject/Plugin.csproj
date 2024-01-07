@@ -43,10 +43,7 @@
   </PropertyGroup>
 
   <Target Name="CopyFiles" AfterTargets="Build">
-    <ItemGroup>
-      <Assemblies Include="$(TargetDir)$(TargetName).dll" />
-    </ItemGroup>
-    <Copy SourceFiles="@(Assemblies)" DestinationFiles="$(TargetPluginDir)$(TargetName).dll" />
+    <CallTarget Targets="CopyDll" Condition="'$(CopyDll)' == 'true'" />
 
     <ItemGroup>
       <BepInExPluginProjectFiles Include="$(MSBuildProjectDirectory)\Plugin.csproj" />
@@ -60,5 +57,12 @@
     </ItemGroup>
     <RemoveDir Directories="$(TargetNextProjectDir)" />
     <Copy SourceFiles="@(NextProjectFiles)" DestinationFiles="$(TargetNextProjectDir)%(RecursiveDir)%(Filename)%(Extension)" />
+  </Target>
+
+  <Target Name="CopyDll">
+    <ItemGroup>
+      <Assemblies Include="$(TargetDir)$(TargetName).dll" />
+    </ItemGroup>
+    <Copy SourceFiles="@(Assemblies)" DestinationFiles="$(TargetPluginDir)$(TargetName).dll" />
   </Target>
 </Project>
