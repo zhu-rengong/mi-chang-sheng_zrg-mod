@@ -90,6 +90,14 @@ public class Plugin : BaseUnityPlugin
             new GUIPackage.item(4601).realizeSeid2(2);
             new GUIPackage.item(3540).realizeSeid1(1);
         }
+
+        // 玩家拥有天赋【驭X灵体】：
+        // 初始X之道悟道经验+1000
+        if (PlayerEx.HasTianFu(690091)) { PlayerEx.Player.wuDaoMag.addWuDaoEx(1, 1000); }
+        if (PlayerEx.HasTianFu(690101)) { PlayerEx.Player.wuDaoMag.addWuDaoEx(3, 1000); }
+        if (PlayerEx.HasTianFu(690111)) { PlayerEx.Player.wuDaoMag.addWuDaoEx(2, 1000); }
+        if (PlayerEx.HasTianFu(690121)) { PlayerEx.Player.wuDaoMag.addWuDaoEx(4, 1000); }
+        if (PlayerEx.HasTianFu(690131)) { PlayerEx.Player.wuDaoMag.addWuDaoEx(5, 1000); }
     }
 
     [HarmonyPostfix, HarmonyPatch(typeof(LunDaoHuiHe), "Init")]
