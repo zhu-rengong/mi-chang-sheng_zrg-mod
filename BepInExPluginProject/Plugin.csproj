@@ -36,20 +36,29 @@
   </ItemGroup>
 
   <PropertyGroup>
-    <ModDeployDir>D:\Program Files (x86)\Steam\steamapps\common\觅长生\本地Mod测试\zrgMod\plugins\</ModDeployDir>
+    <ModDeployDir>D:\Program Files (x86)\Steam\steamapps\common\觅长生\本地Mod测试\zrgMod\</ModDeployDir>
+    <TargetPluginDir>$(ModDeployDir)plugins\</TargetPluginDir>
+    <TargetBepInExPluginProjectDir>$(TargetPluginDir)BepInExPluginProject\</TargetBepInExPluginProjectDir>
+    <TargetNextProjectDir>$(TargetPluginDir)Next\</TargetNextProjectDir>
   </PropertyGroup>
 
   <Target Name="CopyFiles" AfterTargets="Build">
     <ItemGroup>
       <Assemblies Include="$(TargetDir)$(TargetName).dll" />
     </ItemGroup>
-    <Copy SourceFiles="@(Assemblies)" DestinationFiles="$(ModDeployDir)$(TargetName).dll" />
+    <Copy SourceFiles="@(Assemblies)" DestinationFiles="$(TargetPluginDir)$(TargetName).dll" />
 
     <ItemGroup>
-      <SourceFiles Include="$(MSBuildProjectDirectory)\Plugin.csproj"/>
-      <SourceFiles Include="$(MSBuildProjectDirectory)\*.cs" />
+      <BepInExPluginProjectFiles Include="$(MSBuildProjectDirectory)\Plugin.csproj" />
+      <BepInExPluginProjectFiles Include="$(MSBuildProjectDirectory)\*.cs" />
     </ItemGroup>
-    <RemoveDir Directories="$(ModDeployDir)ModCodeProject" />
-    <Copy SourceFiles="@(SourceFiles)" DestinationFiles="$(ModDeployDir)ModCodeProject\%(RecursiveDir)%(Filename)%(Extension)" />
+    <RemoveDir Directories="$(TargetBepInExPluginProjectDir)" />
+    <Copy SourceFiles="@(BepInExPluginProjectFiles)" DestinationFiles="$(TargetBepInExPluginProjectDir)%(RecursiveDir)%(Filename)%(Extension)" />
+
+    <ItemGroup>
+      <NextProjectFiles Include="$(MSBuildProjectDirectory)\..\NextProject\**\*.*" />
+    </ItemGroup>
+    <RemoveDir Directories="$(TargetNextProjectDir)" />
+    <Copy SourceFiles="@(NextProjectFiles)" DestinationFiles="$(TargetNextProjectDir)%(RecursiveDir)%(Filename)%(Extension)" />
   </Target>
 </Project>

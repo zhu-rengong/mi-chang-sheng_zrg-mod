@@ -1,0 +1,22 @@
+{
+  "buffid": 690102,
+  "BuffIcon": 0,
+  "skillEffect": "fx_Summoner_o",
+  "name": "驭水体",
+  "Affix": [
+    46
+  ],
+  "bufftype": 3,
+  "seid": [
+    39
+  ],
+  "descr": "每消耗一点水系灵气，获得【驭水】*1",
+  "trigger": 27,
+  "removeTrigger": 7,
+  "script": "Buff",
+  "looptime": 1,
+  "totaltime": 1,
+  "BuffType": 0,
+  "isHide": 0,
+  "ShowOnlyOne": 1
+}

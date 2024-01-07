@@ -1,0 +1,22 @@
+{
+  "buffid": 690112,
+  "BuffIcon": 0,
+  "skillEffect": "fx_Summoner_o",
+  "name": "驭木体",
+  "Affix": [
+    45
+  ],
+  "bufftype": 3,
+  "seid": [
+    39
+  ],
+  "descr": "每消耗一点木系灵气，获得【驭木】*1",
+  "trigger": 27,
+  "removeTrigger": 7,
+  "script": "Buff",
+  "looptime": 1,
+  "totaltime": 1,
+  "BuffType": 0,
+  "isHide": 0,
+  "ShowOnlyOne": 1
+}

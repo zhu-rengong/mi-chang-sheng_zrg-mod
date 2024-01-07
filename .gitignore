@@ -1,4 +1,12 @@
 *
 !.gitignore
-!*.cs
-!*.csproj
+!/BepInExPluginProject/
+!/BepInExPluginProject/**/
+/BepInExPluginProject/bin/
+/BepInExPluginProject/obj/
+/BepInExPluginProject/Refs/
+!/NextProject/
+!/NextProject/**/
+!*.*
+
+
