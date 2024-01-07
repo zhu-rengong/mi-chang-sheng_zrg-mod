@@ -38,25 +38,11 @@
   <PropertyGroup>
     <ModDeployDir>D:\Program Files (x86)\Steam\steamapps\common\觅长生\本地Mod测试\zrgMod\</ModDeployDir>
     <TargetPluginDir>$(ModDeployDir)plugins\</TargetPluginDir>
-    <TargetBepInExPluginProjectDir>$(TargetPluginDir)BepInExPluginProject\</TargetBepInExPluginProjectDir>
     <TargetNextProjectDir>$(TargetPluginDir)Next\</TargetNextProjectDir>
   </PropertyGroup>
 
   <Target Name="CopyFiles" AfterTargets="Build">
     <CallTarget Targets="CopyDll" Condition="'$(CopyDll)' == 'true'" />
-
-    <ItemGroup>
-      <BepInExPluginProjectFiles Include="$(MSBuildProjectDirectory)\Plugin.csproj" />
-      <BepInExPluginProjectFiles Include="$(MSBuildProjectDirectory)\*.cs" />
-    </ItemGroup>
-    <RemoveDir Directories="$(TargetBepInExPluginProjectDir)" />
-    <Copy SourceFiles="@(BepInExPluginProjectFiles)" DestinationFiles="$(TargetBepInExPluginProjectDir)%(RecursiveDir)%(Filename)%(Extension)" />
-
-    <ItemGroup>
-      <NextProjectFiles Include="$(MSBuildProjectDirectory)\..\NextProject\**\*.*" />
-    </ItemGroup>
-    <RemoveDir Directories="$(TargetNextProjectDir)" />
-    <Copy SourceFiles="@(NextProjectFiles)" DestinationFiles="$(TargetNextProjectDir)%(RecursiveDir)%(Filename)%(Extension)" />
   </Target>
 
   <Target Name="CopyDll">
