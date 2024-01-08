@@ -1,12 +1,17 @@
 *
 !.gitignore
+!*.bat
 !/BepInExPluginProject/
 !/BepInExPluginProject/**/
+!/BepInExPluginProject/*.*
+!/BepInExPluginProject/**/*.*
 /BepInExPluginProject/bin/
 /BepInExPluginProject/obj/
 /BepInExPluginProject/Refs/
 !/NextProject/
 !/NextProject/**/
-!*.*
+!/NextProject/*.*
+!/NextProject/**/*.*
+
 
 

@@ -1,0 +1,10 @@
+﻿[
+  {
+    "id": "zrgMod_dummyDialogEvent",
+    "character": {},
+    "dialog": [
+      "RunLua*zrgMod_dummyDialogEvent#run"
+    ],
+    "option": []
+  }
+]
