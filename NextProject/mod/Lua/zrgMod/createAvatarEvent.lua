@@ -94,8 +94,8 @@ function M.run(runner, env)
     -- 玩家拥有天赋【驭X灵体】：
     -- 初始X之道悟道经验+1000
     if PlayerEx.HasTianFu(690091) then PlayerEx.Player.wuDaoMag:addWuDaoEx(1, 1000) end
-    if PlayerEx.HasTianFu(690101) then PlayerEx.Player.wuDaoMag:addWuDaoEx(2, 1000) end
-    if PlayerEx.HasTianFu(690111) then PlayerEx.Player.wuDaoMag:addWuDaoEx(3, 1000) end
+    if PlayerEx.HasTianFu(690101) then PlayerEx.Player.wuDaoMag:addWuDaoEx(3, 1000) end
+    if PlayerEx.HasTianFu(690111) then PlayerEx.Player.wuDaoMag:addWuDaoEx(2, 1000) end
     if PlayerEx.HasTianFu(690121) then PlayerEx.Player.wuDaoMag:addWuDaoEx(4, 1000) end
     if PlayerEx.HasTianFu(690131) then PlayerEx.Player.wuDaoMag:addWuDaoEx(5, 1000) end
 
@@ -105,6 +105,12 @@ function M.run(runner, env)
         for id = 6001, 6007, 1 do
             addItem(id, 100)
         end
+    end
+
+    -- 玩家拥有天赋【能工巧匠】：
+    -- 初始学会《驱物术》
+    if PlayerEx.HasTianFu(690161) then
+        addHasSkill(518)
     end
 end
 
