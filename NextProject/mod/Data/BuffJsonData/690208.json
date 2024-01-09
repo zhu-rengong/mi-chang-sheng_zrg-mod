@@ -1,0 +1,20 @@
+{
+  "buffid": 690208,
+  "BuffIcon": 0,
+  "skillEffect": "fx_Summoner_o",
+  "name": "混沌元灵7",
+  "Affix": [],
+  "bufftype": 3,
+  "seid": [
+    89
+  ],
+  "descr": "",
+  "trigger": 2,
+  "removeTrigger": 7,
+  "script": "Buff",
+  "looptime": 1,
+  "totaltime": 1,
+  "BuffType": 0,
+  "isHide": 1,
+  "ShowOnlyOne": 0
+}

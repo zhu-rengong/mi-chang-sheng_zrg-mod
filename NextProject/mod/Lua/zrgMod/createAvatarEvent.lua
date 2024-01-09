@@ -25,15 +25,40 @@ local function addHasSkill(skillID)
 end
 
 ---@param skillID integer
----@param level? integer
-local function addHasStaticSkill(skillID, level)
+local function addHasStaticSkill(skillID)
     local player = PlayerEx.Player
-    if level == nil then
-        player:addHasStaticSkillList(skillID)
-    else
-        player:addHasStaticSkillList(skillID, level)
+    local firstAdd = true
+    for _, hasStaticSkill in pairs(player.hasStaticSkillList) do
+        if hasStaticSkill.itemId == skillID then
+            firstAdd = false
+            break
+        end
     end
-    GUIPackage.StaticSkill(Tools.instance:getStaticSkillKeyByID(skillID), 0, 5):Puting(player, player, 3)
+    player:addHasStaticSkillList(skillID)
+    if firstAdd then
+        GUIPackage.StaticSkill(Tools.instance:getStaticSkillKeyByID(skillID), 0, 5):Puting(player, player, 3)
+    end
+end
+
+---@param skillID integer
+---@param level? integer
+local function staticSkillLevelUp(skillID, level)
+    level = level or 1
+    local player = PlayerEx.Player
+    for _, hasStaticSkill in pairs(player.hasStaticSkillList) do
+        if hasStaticSkill.itemId == skillID then
+            while level > 0 do
+                if hasStaticSkill.level < 5 then
+                    hasStaticSkill.level = hasStaticSkill.level + 1
+                    GUIPackage.StaticSkill(Tools.instance:getStaticSkillKeyByID(skillID), 0, 5):Puting(player, player, 3)
+                else
+                    break
+                end
+                level = level - 1
+            end
+            break
+        end
+    end
 end
 
 function M.run(runner, env)
@@ -55,8 +80,9 @@ function M.run(runner, env)
     if PlayerEx.HasTianFu(690021) then
         PlayerEx.Player.wuDaoMag:addWuDaoEx(21, 5000)
         for _, id in ipairs({ 2101, 2111, 2121, 2122 }) do
-            PlayerEx.Player.wuDaoMag:addWuDaoSkill(21, id)
-            PlayerEx.Player.WuDaoDian = PlayerEx.Player.WuDaoDian + jsonData.instance.WuDaoJson:TryGetField(tostring(id)):TryGetField("Cast").I
+            if PlayerEx.Player.wuDaoMag:addWuDaoSkill(21, id) then
+                PlayerEx.Player.WuDaoDian = PlayerEx.Player.WuDaoDian + jsonData.instance.WuDaoJson:TryGetField(tostring(id)):TryGetField("Cast").I
+            end
         end
     end
 
@@ -66,8 +92,9 @@ function M.run(runner, env)
     if PlayerEx.HasTianFu(690031) then
         PlayerEx.Player.wuDaoMag:addWuDaoEx(22, 5000)
         for _, id in ipairs({ 2201, 2202, 2211, 2221 }) do
-            PlayerEx.Player.wuDaoMag:addWuDaoSkill(22, id)
-            PlayerEx.Player.WuDaoDian = PlayerEx.Player.WuDaoDian + jsonData.instance.WuDaoJson:TryGetField(tostring(id)):TryGetField("Cast").I
+            if PlayerEx.Player.wuDaoMag:addWuDaoSkill(22, id) then
+                PlayerEx.Player.WuDaoDian = PlayerEx.Player.WuDaoDian + jsonData.instance.WuDaoJson:TryGetField(tostring(id)):TryGetField("Cast").I
+            end
         end
     end
 
@@ -78,8 +105,9 @@ function M.run(runner, env)
     if PlayerEx.HasTianFu(690041) then
         PlayerEx.Player.wuDaoMag:addWuDaoEx(10, 5000)
         for _, id in ipairs({ 1001, 1011, 1022, 1031 }) do
-            PlayerEx.Player.wuDaoMag:addWuDaoSkill(10, id)
-            PlayerEx.Player.WuDaoDian = PlayerEx.Player.WuDaoDian + jsonData.instance.WuDaoJson:TryGetField(tostring(id)):TryGetField("Cast").I
+            if PlayerEx.Player.wuDaoMag:addWuDaoSkill(10, id) then
+                PlayerEx.Player.WuDaoDian = PlayerEx.Player.WuDaoDian + jsonData.instance.WuDaoJson:TryGetField(tostring(id)):TryGetField("Cast").I
+            end
         end
         addHasSkill(801)
     end
@@ -121,8 +149,9 @@ function M.run(runner, env)
             PlayerEx.Player.wuDaoMag:addWuDaoEx(i, 3000)
         end
         for _, data in ipairs({ { 1, 101 }, { 2, 201 }, { 3, 301 }, { 4, 401 }, { 5, 501 }, }) do
-            PlayerEx.Player.wuDaoMag:addWuDaoSkill(data[1], data[2])
-            PlayerEx.Player.WuDaoDian = PlayerEx.Player.WuDaoDian + jsonData.instance.WuDaoJson:TryGetField(data[2]):TryGetField("Cast").I
+            if PlayerEx.Player.wuDaoMag:addWuDaoSkill(data[1], data[2]) then
+                PlayerEx.Player.WuDaoDian = PlayerEx.Player.WuDaoDian + jsonData.instance.WuDaoJson:TryGetField(data[2]):TryGetField("Cast").I
+            end
         end
     end
 
@@ -131,6 +160,13 @@ function M.run(runner, env)
     if PlayerEx.HasTianFu(690191) then
         addItem(11901, 1)
         PlayerEx.AddSeaShengWang(50)
+    end
+
+    -- 玩家拥有天赋【镇静如山】：
+    -- 初始学会《冰心诀》3级
+    if PlayerEx.HasTianFu(690251) then
+        addHasStaticSkill(510)
+        staticSkillLevelUp(510, 2)
     end
 end
 

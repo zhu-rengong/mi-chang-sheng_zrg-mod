@@ -34,6 +34,7 @@
   <ItemGroup>
     <Compile Include="Plugin.cs" />
     <Compile Include="PluginSea.cs" />
+    <Compile Include="PluginReputation.cs" />
   </ItemGroup>
 
   <PropertyGroup>
