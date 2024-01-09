@@ -33,6 +33,7 @@
 
   <ItemGroup>
     <Compile Include="Plugin.cs" />
+    <Compile Include="PluginSea.cs" />
   </ItemGroup>
 
   <PropertyGroup>

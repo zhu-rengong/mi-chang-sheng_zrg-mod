@@ -125,6 +125,13 @@ function M.run(runner, env)
             PlayerEx.Player.WuDaoDian = PlayerEx.Player.WuDaoDian + jsonData.instance.WuDaoJson:TryGetField(data[2]):TryGetField("Cast").I
         end
     end
+
+    -- 玩家拥有天赋【航海士】：
+    -- 海上声望+50
+    if PlayerEx.HasTianFu(690191) then
+        addItem(11901, 1)
+        PlayerEx.AddSeaShengWang(50)
+    end
 end
 
 return M

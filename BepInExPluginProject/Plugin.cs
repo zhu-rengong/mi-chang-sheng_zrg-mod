@@ -13,7 +13,7 @@ using System.Diagnostics;
 namespace zrgMod;
 
 [BepInPlugin("zrgMod", "zrgMod", "1.0.0")]
-public class Plugin : BaseUnityPlugin
+public partial class Plugin : BaseUnityPlugin
 {
     public static ManualLogSource LogSource;
 
@@ -23,13 +23,13 @@ public class Plugin : BaseUnityPlugin
         Harmony.CreateAndPatchAll(typeof(Plugin), "zrgMod");
     }
 
-    [HarmonyPostfix, HarmonyPatch(typeof(MainUICreateAvatar), "CreateFinsh")]
+    [HarmonyPostfix, HarmonyPatch(typeof(MainUICreateAvatar), nameof(MainUICreateAvatar.CreateFinsh))]
     public static void MainUICreateAvatar_CreateFinsh_Postfix()
     {
 
     }
 
-    [HarmonyPostfix, HarmonyPatch(typeof(LunDaoHuiHe), "Init")]
+    [HarmonyPostfix, HarmonyPatch(typeof(LunDaoHuiHe), nameof(LunDaoHuiHe.Init))]
     public static void LunDaoHuiHe_Init_Postfix(LunDaoHuiHe __instance)
     {
         // 玩家拥有天赋【殇道初明】：论道回合+1
@@ -41,7 +41,7 @@ public class Plugin : BaseUnityPlugin
         }
     }
 
-    [HarmonyTranspiler, HarmonyPatch(typeof(GUIPackage.item), "gongneng")]
+    [HarmonyTranspiler, HarmonyPatch(typeof(GUIPackage.item), nameof(GUIPackage.item.gongneng))]
     public static IEnumerable<CodeInstruction> GUIPackage_item_gongneng_Transpiler(
         IEnumerable<CodeInstruction> instructions,
         ILGenerator ilGenerator)
