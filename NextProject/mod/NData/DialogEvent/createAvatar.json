@@ -1,0 +1,10 @@
+﻿[
+  {
+    "id": "zrgMod_createAvatarEvent",
+    "character": {},
+    "dialog": [
+      "RunLua*zrgMod/createAvatarEvent#run"
+    ],
+    "option": []
+  }
+]

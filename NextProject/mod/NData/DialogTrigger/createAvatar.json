@@ -1,0 +1,8 @@
+﻿[
+  {
+    "id": "zrgMod_createAvatarTrigger",
+    "type": "FirstEnterGame",
+    "condition": "",
+    "triggerEvent": "zrgMod_createAvatarEvent"
+  }
+]

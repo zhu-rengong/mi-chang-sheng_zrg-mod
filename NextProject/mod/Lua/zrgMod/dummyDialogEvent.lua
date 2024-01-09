@@ -1,7 +1,7 @@
 ﻿local M = {}
 
 function M.run(runner, env)
-	runner.ShowTip("zrgMod", 0)
+	runner.Nothing()
 end
 
 return M
