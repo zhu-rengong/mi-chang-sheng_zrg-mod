@@ -36,8 +36,8 @@
     "Title": "炼丹狂魔",
     "fenZu": 690021,
     "feiYong": 15,
-    "fenLei": "你的出生",
-    "fenLeiGuanLian": 3,
+    "fenLei": "角色设定",
+    "fenLeiGuanLian": 2,
     "seid": [
       16,
       21,
@@ -52,8 +52,8 @@
     "Title": "炼器狂魔",
     "fenZu": 690021,
     "feiYong": 15,
-    "fenLei": "你的出生",
-    "fenLeiGuanLian": 3,
+    "fenLei": "角色设定",
+    "fenLeiGuanLian": 2,
     "seid": [
       16
     ],
@@ -66,8 +66,8 @@
     "Title": "布阵狂魔",
     "fenZu": 690021,
     "feiYong": 15,
-    "fenLei": "你的出生",
-    "fenLeiGuanLian": 3,
+    "fenLei": "角色设定",
+    "fenLeiGuanLian": 2,
     "seid": [
       16
     ],
@@ -242,5 +242,21 @@
     "jiesuo": 0,
     "Desc": "初始学会《驱物术》；释放【驱物术】吸收一点灵气，但获得【神殇】*1，且有50%的概率获得【滞气】*1；悟性+15。",
     "Info": "你通晓算术和力艺之学，可以娴熟地利用自然规律精确掌控物体运动，但对精神的消耗也会让你感到颇为疲倦。"
+  },
+  "690171": {
+    "id": 690171,
+    "Title": "心思繁重",
+    "fenZu": 690171,
+    "feiYong": 4,
+    "fenLei": "角色设定",
+    "fenLeiGuanLian": 2,
+    "seid": [
+      2,
+      25,
+      12
+    ],
+    "jiesuo": 0,
+    "Desc": "悟性+20；悟道速度+20%；修炼速度-20%。",
+    "Info": "你心思缜密，对事物的洞察力超乎寻常。但心之纷扰以及庞杂的思绪对你的修炼造成了不少阻碍。"
   }
 }
