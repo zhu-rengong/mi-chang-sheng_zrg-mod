@@ -1,0 +1,212 @@
+{
+  "690274": {
+    "id": 690274,
+    "Skill_ID": 690273,
+    "Skill_Lv": 1,
+    "name": "妖灵·覆铠",
+    "Affix": [],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "免疫小于等于2点的伤害。",
+    "descr": "免疫小于等于2点的伤害。",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 1,
+    "Skill_Speed": 0,
+    "DF": 1,
+    "TuJianType": 7
+  },
+  "690275": {
+    "id": 690275,
+    "Skill_ID": 690273,
+    "Skill_Lv": 2,
+    "name": "妖灵·覆铠",
+    "Affix": [],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "免疫小于等于3点的伤害。",
+    "descr": "免疫小于等于3点的伤害。",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 6,
+    "Skill_Speed": 0,
+    "DF": 1,
+    "TuJianType": 7
+  },
+  "690276": {
+    "id": 690276,
+    "Skill_ID": 690273,
+    "Skill_Lv": 3,
+    "name": "妖灵·覆铠",
+    "Affix": [],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "免疫小于等于4点的伤害。",
+    "descr": "免疫小于等于4点的伤害。",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 12,
+    "Skill_Speed": 0,
+    "DF": 1,
+    "TuJianType": 7
+  },
+  "690277": {
+    "id": 690277,
+    "Skill_ID": 690273,
+    "Skill_Lv": 4,
+    "name": "妖灵·覆铠",
+    "Affix": [],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "免疫小于等于10点的伤害。",
+    "descr": "免疫小于等于10点的伤害。",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 24,
+    "Skill_Speed": 0,
+    "DF": 1,
+    "TuJianType": 7
+  },
+  "690278": {
+    "id": 690278,
+    "Skill_ID": 690273,
+    "Skill_Lv": 5,
+    "name": "妖灵·覆铠",
+    "Affix": [],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "免疫小于等于16点的伤害。",
+    "descr": "免疫小于等于16点的伤害。",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 48,
+    "Skill_Speed": 0,
+    "DF": 1,
+    "TuJianType": 7
+  },
+  "690294": {
+    "id": 690294,
+    "Skill_ID": 690293,
+    "Skill_Lv": 1,
+    "name": "妖灵·韧甲",
+    "Affix": [],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "受到的伤害-2",
+    "descr": "受到的伤害-2",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 2,
+    "typePinJie": 2,
+    "Skill_castTime": 1,
+    "Skill_Speed": 0,
+    "DF": 1,
+    "TuJianType": 7
+  },
+  "690295": {
+    "id": 690295,
+    "Skill_ID": 690293,
+    "Skill_Lv": 2,
+    "name": "妖灵·韧甲",
+    "Affix": [],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "受到的伤害-3",
+    "descr": "受到的伤害-3",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 2,
+    "typePinJie": 2,
+    "Skill_castTime": 30,
+    "Skill_Speed": 0,
+    "DF": 1,
+    "TuJianType": 7
+  },
+  "690296": {
+    "id": 690296,
+    "Skill_ID": 690293,
+    "Skill_Lv": 3,
+    "name": "妖灵·韧甲",
+    "Affix": [],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "受到的伤害-4",
+    "descr": "受到的伤害-4",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 2,
+    "typePinJie": 2,
+    "Skill_castTime": 60,
+    "Skill_Speed": 0,
+    "DF": 1,
+    "TuJianType": 7
+  },
+  "690297": {
+    "id": 690297,
+    "Skill_ID": 690293,
+    "Skill_Lv": 4,
+    "name": "妖灵·韧甲",
+    "Affix": [],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "受到的伤害-10",
+    "descr": "受到的伤害-10",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 2,
+    "typePinJie": 2,
+    "Skill_castTime": 120,
+    "Skill_Speed": 0,
+    "DF": 1,
+    "TuJianType": 7
+  },
+  "690298": {
+    "id": 690298,
+    "Skill_ID": 690293,
+    "Skill_Lv": 5,
+    "name": "妖灵·韧甲",
+    "Affix": [],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "受到的伤害-16",
+    "descr": "受到的伤害-16",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 2,
+    "typePinJie": 2,
+    "Skill_castTime": 240,
+    "Skill_Speed": 0,
+    "DF": 1,
+    "TuJianType": 7
+  }
+}

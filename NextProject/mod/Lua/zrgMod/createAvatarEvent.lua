@@ -34,8 +34,8 @@ local function addHasStaticSkill(skillID)
             break
         end
     end
-    player:addHasStaticSkillList(skillID)
     if firstAdd then
+        player:addHasStaticSkillList(skillID)
         GUIPackage.StaticSkill(Tools.instance:getStaticSkillKeyByID(skillID), 0, 5):Puting(player, player, 3)
     end
 end
@@ -131,7 +131,7 @@ function M.run(runner, env)
     -- 初始获得大量一品药材
     if PlayerEx.HasTianFu(690151) then
         for id = 6001, 6007, 1 do
-            addItem(id, 100)
+            addItem(id, 500)
         end
     end
 
@@ -168,6 +168,28 @@ function M.run(runner, env)
         addHasStaticSkill(510)
         staticSkillLevelUp(510, 2)
     end
+
+    -- 妖灵系列
+    if PlayerEx.HasTianFu(690271) then addHasStaticSkill(690273) end -- 覆铠
+    if PlayerEx.HasTianFu(690291) then addHasStaticSkill(690293) end -- 韧甲
+
+    -- if PlayerEx.HasTianFu(690281) then addHasStaticSkill(920) end -- 灵巧
+    -- if PlayerEx.HasTianFu(690291) then addHasStaticSkill(956) end -- 储海
+    -- if PlayerEx.HasTianFu(690301) then addHasStaticSkill(982) end -- 储灵
+    -- if PlayerEx.HasTianFu(690311) then addHasStaticSkill(983) end -- 引灵
+    -- if PlayerEx.HasTianFu(690321) then addHasStaticSkill(980) end -- 健体
+    -- if PlayerEx.HasTianFu(690331) then addHasStaticSkill(921) end -- 结甲
+    -- if PlayerEx.HasTianFu(690341) then addHasStaticSkill(922) end -- 御土
+    -- if PlayerEx.HasTianFu(690351) then addHasStaticSkill(923) end -- 霜甲
+    -- if PlayerEx.HasTianFu(690361) then addHasStaticSkill(901) end -- 木毒
+    -- if PlayerEx.HasTianFu(690371) then addHasStaticSkill(916) end -- 灼烧
+    -- if PlayerEx.HasTianFu(690381) then addHasStaticSkill(926) end -- 龙甲
+    -- if PlayerEx.HasTianFu(690391) then addHasStaticSkill(927) end -- 瘴毒
+    -- if PlayerEx.HasTianFu(690401) then addHasStaticSkill(928) end -- 灼息
+    -- if PlayerEx.HasTianFu(690411) then addHasStaticSkill(930) end -- 驱藤
+    -- if PlayerEx.HasTianFu(690421) then addHasStaticSkill(961) end -- 毒体
+    -- if PlayerEx.HasTianFu(690431) then addHasStaticSkill(981) end -- 强攻
+    -- if PlayerEx.HasTianFu(690441) then addHasStaticSkill(979) end -- 兽力
 end
 
 return M

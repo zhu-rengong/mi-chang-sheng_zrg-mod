@@ -10,7 +10,7 @@
   "seid": [
     5
   ],
-  "descr": "战斗开始时，吸收两点魔气。",
+  "descr": "战斗开始时，吸收一点魔气。",
   "trigger": 12,
   "removeTrigger": 7,
   "script": "Buff",

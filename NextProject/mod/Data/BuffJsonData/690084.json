@@ -10,7 +10,7 @@
   "seid": [
     5
   ],
-  "descr": "回合开始前，获得【减伤】*1。",
+  "descr": "回合开始前，获得【减伤】*2。",
   "trigger": 1,
   "removeTrigger": 7,
   "script": "Buff",
