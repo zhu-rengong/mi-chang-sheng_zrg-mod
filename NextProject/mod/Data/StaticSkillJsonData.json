@@ -208,5 +208,350 @@
     "Skill_Speed": 0,
     "DF": 1,
     "TuJianType": 7
+  },
+  "690314": {
+    "id": 690314,
+    "Skill_ID": 690313,
+    "Skill_Lv": 1,
+    "name": "妖灵·霜甲",
+    "Affix": [
+      9
+    ],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "每次受到伤害，有20%给敌人施加#c449491【<hy t=霜冻 l=2_101_2_9 fhc=#e86524 ul=1>】#n*1",
+    "descr": "每次受到伤害，有20%给敌人施加【霜冻】*1",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 1,
+    "Skill_Speed": 0,
+    "DF": 1,
+    "TuJianType": 7
+  },
+  "690315": {
+    "id": 690315,
+    "Skill_ID": 690313,
+    "Skill_Lv": 2,
+    "name": "妖灵·霜甲",
+    "Affix": [
+      9
+    ],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "每次受到伤害，有25%给敌人施加#c449491【<hy t=霜冻 l=2_101_2_9 fhc=#e86524 ul=1>】#n*1",
+    "descr": "每次受到伤害，有25%给敌人施加【霜冻】*1",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 6,
+    "Skill_Speed": 0,
+    "DF": 1,
+    "TuJianType": 7
+  },
+  "690316": {
+    "id": 690316,
+    "Skill_ID": 690313,
+    "Skill_Lv": 3,
+    "name": "妖灵·霜甲",
+    "Affix": [
+      9
+    ],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "每次受到伤害，有30%给敌人施加#c449491【<hy t=霜冻 l=2_101_2_9 fhc=#e86524 ul=1>】#n*1",
+    "descr": "每次受到伤害，有30%给敌人施加【霜冻】*1",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 12,
+    "Skill_Speed": 0,
+    "DF": 1,
+    "TuJianType": 7
+  },
+  "690317": {
+    "id": 690317,
+    "Skill_ID": 690313,
+    "Skill_Lv": 4,
+    "name": "妖灵·霜甲",
+    "Affix": [
+      9
+    ],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "每次受到伤害，有30%给敌人施加#c449491【<hy t=霜冻 l=2_101_2_9 fhc=#e86524 ul=1>】#n*2",
+    "descr": "每次受到伤害，有30%给敌人施加【霜冻】*2",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 24,
+    "Skill_Speed": 0,
+    "DF": 1,
+    "TuJianType": 7
+  },
+  "690318": {
+    "id": 690318,
+    "Skill_ID": 690313,
+    "Skill_Lv": 5,
+    "name": "妖灵·霜甲",
+    "Affix": [
+      9
+    ],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "每次受到伤害，有30%给敌人施加#c449491【<hy t=霜冻 l=2_101_2_9 fhc=#e86524 ul=1>】#n*3",
+    "descr": "每次受到伤害，有30%给敌人施加【霜冻】*3",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 48,
+    "Skill_Speed": 0,
+    "DF": 1,
+    "TuJianType": 7
+  },
+  "690334": {
+    "id": 690334,
+    "Skill_ID": 690333,
+    "Skill_Lv": 1,
+    "name": "妖灵·结甲",
+    "Affix": [
+      5
+    ],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "战斗开始时，获得#c449491【<hy t=护罩 l=2_101_1_5 fhc=#e86524 ul=1>】#n*6",
+    "descr": "战斗开始时，获得【护罩】*6",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 1,
+    "Skill_Speed": 0,
+    "DF": 0,
+    "TuJianType": 7
+  },
+  "690335": {
+    "id": 690335,
+    "Skill_ID": 690333,
+    "Skill_Lv": 2,
+    "name": "妖灵·结甲",
+    "Affix": [
+      5
+    ],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "战斗开始时，获得#c449491【<hy t=护罩 l=2_101_1_5 fhc=#e86524 ul=1>】#n*12",
+    "descr": "战斗开始时，获得【护罩】*12",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 6,
+    "Skill_Speed": 0,
+    "DF": 0,
+    "TuJianType": 7
+  },
+  "690336": {
+    "id": 690336,
+    "Skill_ID": 690333,
+    "Skill_Lv": 3,
+    "name": "妖灵·结甲",
+    "Affix": [
+      5
+    ],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "战斗开始时，获得#c449491【<hy t=护罩 l=2_101_1_5 fhc=#e86524 ul=1>】#n*24",
+    "descr": "战斗开始时，获得【护罩】*24",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 12,
+    "Skill_Speed": 0,
+    "DF": 0,
+    "TuJianType": 7
+  },
+  "690337": {
+    "id": 690337,
+    "Skill_ID": 690333,
+    "Skill_Lv": 4,
+    "name": "妖灵·结甲",
+    "Affix": [
+      5
+    ],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "战斗开始时，获得#c449491【<hy t=护罩 l=2_101_1_5 fhc=#e86524 ul=1>】#n*48",
+    "descr": "战斗开始时，获得【护罩】*48",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 24,
+    "Skill_Speed": 0,
+    "DF": 0,
+    "TuJianType": 7
+  },
+  "690338": {
+    "id": 690338,
+    "Skill_ID": 690333,
+    "Skill_Lv": 5,
+    "name": "妖灵·结甲",
+    "Affix": [
+      5
+    ],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "战斗开始时，获得#c449491【<hy t=护罩 l=2_101_1_5 fhc=#e86524 ul=1>】#n*96",
+    "descr": "战斗开始时，获得【护罩】*96",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 48,
+    "Skill_Speed": 0,
+    "DF": 0,
+    "TuJianType": 7
+  },
+  "690354": {
+    "id": 690354,
+    "Skill_ID": 690353,
+    "Skill_Lv": 1,
+    "name": "妖灵·御土",
+    "Affix": [
+      5
+    ],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "回合结束时，获得#c449491【<hy t=护罩 l=2_101_1_5 fhc=#e86524 ul=1>】#n*5",
+    "descr": "回合结束时，获得【护罩】*5",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 1,
+    "Skill_Speed": 0,
+    "DF": 0,
+    "TuJianType": 7
+  },
+  "690355": {
+    "id": 690355,
+    "Skill_ID": 690353,
+    "Skill_Lv": 2,
+    "name": "妖灵·御土",
+    "Affix": [
+      5
+    ],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "回合结束时，获得#c449491【<hy t=护罩 l=2_101_1_5 fhc=#e86524 ul=1>】#n*10",
+    "descr": "回合结束时，获得【护罩】*10",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 120,
+    "Skill_Speed": 0,
+    "DF": 0,
+    "TuJianType": 7
+  },
+  "690356": {
+    "id": 690356,
+    "Skill_ID": 690353,
+    "Skill_Lv": 3,
+    "name": "妖灵·御土",
+    "Affix": [
+      5
+    ],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "回合结束时，获得#c449491【<hy t=护罩 l=2_101_1_5 fhc=#e86524 ul=1>】#n*20",
+    "descr": "回合结束时，获得【护罩】*20",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 240,
+    "Skill_Speed": 0,
+    "DF": 0,
+    "TuJianType": 7
+  },
+  "690357": {
+    "id": 690357,
+    "Skill_ID": 690353,
+    "Skill_Lv": 4,
+    "name": "妖灵·御土",
+    "Affix": [
+      5
+    ],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "回合结束时，获得#c449491【<hy t=护罩 l=2_101_1_5 fhc=#e86524 ul=1>】#n*40",
+    "descr": "回合结束时，获得【护罩】*40",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 480,
+    "Skill_Speed": 0,
+    "DF": 0,
+    "TuJianType": 7
+  },
+  "690358": {
+    "id": 690358,
+    "Skill_ID": 690353,
+    "Skill_Lv": 5,
+    "name": "妖灵·御土",
+    "Affix": [
+      5
+    ],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "回合结束时，获得#c449491【<hy t=护罩 l=2_101_1_5 fhc=#e86524 ul=1>】#n*80",
+    "descr": "回合结束时，获得【护罩】*80",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 960,
+    "Skill_Speed": 0,
+    "DF": 0,
+    "TuJianType": 7
   }
 }

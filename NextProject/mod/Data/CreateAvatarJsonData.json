@@ -397,7 +397,7 @@
     "id": 690271,
     "Title": "妖灵·覆铠",
     "fenZu": 690271,
-    "feiYong": 1,
+    "feiYong": 2,
     "fenLei": "先天体质",
     "fenLeiGuanLian": 6,
     "seid": [
@@ -411,7 +411,7 @@
     "id": 690291,
     "Title": "妖灵·韧甲",
     "fenZu": 690291,
-    "feiYong": 1,
+    "feiYong": 7,
     "fenLei": "先天体质",
     "fenLeiGuanLian": 6,
     "seid": [
@@ -419,6 +419,48 @@
     ],
     "jiesuo": 0,
     "Desc": "初始掌握《妖灵·韧甲》",
+    "Info": ""
+  },
+  "690311": {
+    "id": 690311,
+    "Title": "妖灵·霜甲",
+    "fenZu": 690311,
+    "feiYong": 2,
+    "fenLei": "先天体质",
+    "fenLeiGuanLian": 6,
+    "seid": [
+      16
+    ],
+    "jiesuo": 0,
+    "Desc": "初始掌握《妖灵·霜甲》",
+    "Info": ""
+  },
+  "690331": {
+    "id": 690331,
+    "Title": "妖灵·结甲",
+    "fenZu": 690331,
+    "feiYong": 2,
+    "fenLei": "先天体质",
+    "fenLeiGuanLian": 6,
+    "seid": [
+      16
+    ],
+    "jiesuo": 0,
+    "Desc": "初始掌握《妖灵·结甲》",
+    "Info": ""
+  },
+  "690351": {
+    "id": 690351,
+    "Title": "妖灵·御土",
+    "fenZu": 690351,
+    "feiYong": 12,
+    "fenLei": "先天体质",
+    "fenLeiGuanLian": 6,
+    "seid": [
+      16
+    ],
+    "jiesuo": 0,
+    "Desc": "初始掌握《妖灵·御土》",
     "Info": ""
   }
 }
