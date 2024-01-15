@@ -344,7 +344,7 @@
     "typePinJie": 2,
     "Skill_castTime": 1,
     "Skill_Speed": 0,
-    "DF": 0,
+    "DF": 1,
     "TuJianType": 7
   },
   "690335": {
@@ -367,7 +367,7 @@
     "typePinJie": 2,
     "Skill_castTime": 6,
     "Skill_Speed": 0,
-    "DF": 0,
+    "DF": 1,
     "TuJianType": 7
   },
   "690336": {
@@ -390,7 +390,7 @@
     "typePinJie": 2,
     "Skill_castTime": 12,
     "Skill_Speed": 0,
-    "DF": 0,
+    "DF": 1,
     "TuJianType": 7
   },
   "690337": {
@@ -413,7 +413,7 @@
     "typePinJie": 2,
     "Skill_castTime": 24,
     "Skill_Speed": 0,
-    "DF": 0,
+    "DF": 1,
     "TuJianType": 7
   },
   "690338": {
@@ -436,7 +436,7 @@
     "typePinJie": 2,
     "Skill_castTime": 48,
     "Skill_Speed": 0,
-    "DF": 0,
+    "DF": 1,
     "TuJianType": 7
   },
   "690354": {
@@ -459,7 +459,7 @@
     "typePinJie": 2,
     "Skill_castTime": 1,
     "Skill_Speed": 0,
-    "DF": 0,
+    "DF": 1,
     "TuJianType": 7
   },
   "690355": {
@@ -482,7 +482,7 @@
     "typePinJie": 2,
     "Skill_castTime": 120,
     "Skill_Speed": 0,
-    "DF": 0,
+    "DF": 1,
     "TuJianType": 7
   },
   "690356": {
@@ -505,7 +505,7 @@
     "typePinJie": 2,
     "Skill_castTime": 240,
     "Skill_Speed": 0,
-    "DF": 0,
+    "DF": 1,
     "TuJianType": 7
   },
   "690357": {
@@ -528,7 +528,7 @@
     "typePinJie": 2,
     "Skill_castTime": 480,
     "Skill_Speed": 0,
-    "DF": 0,
+    "DF": 1,
     "TuJianType": 7
   },
   "690358": {
@@ -551,7 +551,112 @@
     "typePinJie": 2,
     "Skill_castTime": 960,
     "Skill_Speed": 0,
-    "DF": 0,
+    "DF": 1,
+    "TuJianType": 7
+  },
+  "690374": {
+    "id": 690374,
+    "Skill_ID": 690373,
+    "Skill_Lv": 1,
+    "name": "妖灵·龙甲",
+    "Affix": [],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "每次受到技能伤害时，对敌方造成2点伤害。",
+    "descr": "每次受到技能伤害时，对敌方造成2点伤害。",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 1,
+    "Skill_Speed": 0,
+    "DF": 1,
+    "TuJianType": 7
+  },
+  "690375": {
+    "id": 690375,
+    "Skill_ID": 690373,
+    "Skill_Lv": 2,
+    "name": "妖灵·龙甲",
+    "Affix": [],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "每次受到技能伤害时，对敌方造成4点伤害。",
+    "descr": "每次受到技能伤害时，对敌方造成4点伤害。",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 30,
+    "Skill_Speed": 0,
+    "DF": 1,
+    "TuJianType": 7
+  },
+  "690376": {
+    "id": 690376,
+    "Skill_ID": 690373,
+    "Skill_Lv": 3,
+    "name": "妖灵·龙甲",
+    "Affix": [],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "每次受到技能伤害时，对敌方造成8点伤害。",
+    "descr": "每次受到技能伤害时，对敌方造成8点伤害。",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 60,
+    "Skill_Speed": 0,
+    "DF": 1,
+    "TuJianType": 7
+  },
+  "690377": {
+    "id": 690377,
+    "Skill_ID": 690373,
+    "Skill_Lv": 4,
+    "name": "妖灵·龙甲",
+    "Affix": [],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "每次受到技能伤害时，对敌方造成16点伤害。",
+    "descr": "每次受到技能伤害时，对敌方造成16点伤害。",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 120,
+    "Skill_Speed": 0,
+    "DF": 1,
+    "TuJianType": 7
+  },
+  "690378": {
+    "id": 690378,
+    "Skill_ID": 690373,
+    "Skill_Lv": 5,
+    "name": "妖灵·龙甲",
+    "Affix": [],
+    "qingjiaotype": 7,
+    "seid": [
+      1
+    ],
+    "TuJiandescr": "每次受到技能伤害时，对敌方造成32点伤害。",
+    "descr": "每次受到技能伤害时，对敌方造成32点伤害。",
+    "AttackType": 5,
+    "icon": 916,
+    "Skill_LV": 1,
+    "typePinJie": 2,
+    "Skill_castTime": 240,
+    "Skill_Speed": 0,
+    "DF": 1,
     "TuJianType": 7
   }
 }

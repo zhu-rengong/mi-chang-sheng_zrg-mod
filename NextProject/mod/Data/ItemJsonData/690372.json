@@ -1,0 +1,37 @@
+{
+  "id": 690372,
+  "ItemIcon": 3002,
+  "maxNum": 1,
+  "name": "妖灵·龙甲",
+  "FaBaoType": "",
+  "Affix": [],
+  "TuJianType": 0,
+  "ShopType": 99,
+  "ItemFlag": [
+    53,
+    5,
+    502,
+    5026
+  ],
+  "WuWeiType": 0,
+  "ShuXingType": 0,
+  "type": 4,
+  "quality": 2,
+  "typePinJie": 2,
+  "StuTime": 320,
+  "seid": [
+    2
+  ],
+  "vagueType": 1,
+  "price": 0,
+  "desc": "690373.0",
+  "desc2": "",
+  "CanSale": 1,
+  "DanDu": 0,
+  "CanUse": 0,
+  "NPCCanUse": 0,
+  "yaoZhi1": 0,
+  "yaoZhi2": 0,
+  "yaoZhi3": 0,
+  "wuDao": []
+}

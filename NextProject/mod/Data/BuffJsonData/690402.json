@@ -1,0 +1,20 @@
+{
+  "buffid": 690402,
+  "BuffIcon": 0,
+  "skillEffect": "fx_Summoner_o",
+  "name": "化灵术士",
+  "Affix": [],
+  "bufftype": 3,
+  "seid": [
+    43
+  ],
+  "descr": "受到神通伤害时，立即吸收一点灵气。",
+  "trigger": 29,
+  "removeTrigger": 7,
+  "script": "Buff",
+  "looptime": 1,
+  "totaltime": 1,
+  "BuffType": 0,
+  "isHide": 0,
+  "ShowOnlyOne": 1
+}

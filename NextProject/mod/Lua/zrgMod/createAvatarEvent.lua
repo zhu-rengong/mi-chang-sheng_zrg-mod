@@ -175,6 +175,7 @@ function M.run(runner, env)
     if PlayerEx.HasTianFu(690311) then addHasStaticSkill(690313) end -- 霜甲
     if PlayerEx.HasTianFu(690331) then addHasStaticSkill(690333) end -- 结甲
     if PlayerEx.HasTianFu(690351) then addHasStaticSkill(690353) end -- 御土
+    if PlayerEx.HasTianFu(690371) then addHasStaticSkill(690373) end -- 龙甲
 end
 
 return M
